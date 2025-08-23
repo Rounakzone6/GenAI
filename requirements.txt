@@ -1,5 +1,6 @@
 conda create -p venv python==3.12
 ipykernel
+numpy
 
 # different ways to create environment for install any kind of libraries 
 
