@@ -1,0 +1,9 @@
+Hello world!
+This is new line.
+Append operation taking place!
+first line
+second line
+third line
+first line
+second line
+third line
